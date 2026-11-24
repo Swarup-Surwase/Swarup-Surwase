@@ -82,9 +82,9 @@ I'm a first-year B.Tech student who recently started my journey into the world o
 ## 🎯 Goals for This Year
 
 - [x] Create my GitHub profile
-- [ ] Get comfortable with **Python** fundamentals
+- [x] Get comfortable with **Python** fundamentals
 - [ ] Build my first **personal portfolio website** with HTML & CSS
-- [ ] Upload my first **mini projects**
+- [x] Upload my first **mini projects**
 - [ ] Learn **Git** workflow properly
 - [ ] Make my first open-source contribution
 
