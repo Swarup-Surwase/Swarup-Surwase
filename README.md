@@ -68,10 +68,10 @@ I'm a first-year B.Tech student who recently started my journey into the world o
 
 | Focus Area | What I'm Working On | Progress |
 |:--|:--|:--|
-| 🐍 **Python** | Syntax, loops, functions, basic problem solving | ![](https://geps.dev/progress/40?dangerColor=7c3aed&warningColor=7c3aed&successColor=7c3aed) |
-| 🌐 **HTML & CSS** | Building simple, clean web pages | ![](https://geps.dev/progress/35?dangerColor=2563eb&warningColor=2563eb&successColor=2563eb) |
-| 🔧 **Git & GitHub** | Commits, branches, version control basics | ![](https://geps.dev/progress/30?dangerColor=db2777&warningColor=db2777&successColor=db2777) |
-| 🧮 **Problem Solving** | Logic building & beginner DSA concepts | ![](https://geps.dev/progress/20?dangerColor=0d9488&warningColor=0d9488&successColor=0d9488) |
+| 🐍 **Python** | Syntax, loops, functions, basic problem solving | ![](https://geps.dev/progress/100?dangerColor=7c3aed&warningColor=7c3aed&successColor=7c3aed) |
+| 🌐 **HTML & CSS** | Building simple, clean web pages | ![](https://geps.dev/progress/100?dangerColor=2563eb&warningColor=2563eb&successColor=2563eb) |
+| 🔧 **Git & GitHub** | Commits, branches, version control basics | ![](https://geps.dev/progress/40?dangerColor=db2777&warningColor=db2777&successColor=db2777) |
+| 🧮 **Problem Solving** | Logic building & beginner DSA concepts | ![](https://geps.dev/progress/45?dangerColor=0d9488&warningColor=0d9488&successColor=0d9488) |
 
 <br/>
 
