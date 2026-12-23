@@ -28,7 +28,7 @@
 <!-- ===================== ABOUT ME ===================== -->
 ## 👋 About Me
 
-<<img align="right" src="https://avatars.githubusercontent.com/u/324847397?s=64&v=4" alt="Swarup’s GitHub avatar" width="64" />
+<img align="right" src="https://avatars.githubusercontent.com/u/324847397?s=64&v=4" alt="Swarup’s GitHub avatar" width="64" />
 
 I'm a first-year B.Tech student who recently started my journey into the world of programming and technology. I love understanding how things work and turning ideas into small, working programs.
 
